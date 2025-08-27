@@ -26,4 +26,4 @@ O **BrewHub🍺** é um projeto desenvolvido para fornecer aos mestres cervejeir
 6. ↔️ [NxN and 1xN Relationships]
 7. 📤 [Image Upload]
 8. 📡 [AJAX]
-9. 🧑‍💻 [Maintainers]
+9. 🧑‍💻 [Maintainers](https://github.com/guilhermepatr/BrewHub/wiki/9.-Mantenedores)
