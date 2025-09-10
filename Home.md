@@ -3,7 +3,7 @@
 O **BrewHub🍺** é um projeto desenvolvido para fornecer aos mestres cervejeiros um sistema para criar e gerenciar suas receitas. Ele oferece um espaço centralizado para fácil armazenamento e acesso rápido às receitas já criadas, tornando a organização e a pesquisa mais eficientes.
 
 1. 📝 [Descrição](https://github.com/guilhermepatr/BrewHub/wiki/1.-Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
-2. 🧩 [Diagramas de Atividades]
+2. 🧩 [Diagramas de Atividades](https://github.com/guilhermepatr/BrewHub/wiki/2.-Diagramas-de-Atividades)
 3. ⛁ [Modelagem do Banco de Dados]
 4. 🔐 [Autenticação e Área Restrita]
 5. 🆕 [CRUD]
