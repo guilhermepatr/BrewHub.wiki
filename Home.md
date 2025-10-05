@@ -5,7 +5,7 @@ O **BrewHub🍺** é um projeto desenvolvido para fornecer aos mestres cervejeir
 1. 📝 [Descrição](https://github.com/guilhermepatr/BrewHub/wiki/1.-Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
 2. 🧩 [Diagramas de Atividades](https://github.com/guilhermepatr/BrewHub/wiki/2.-Diagramas-de-Atividades)
 3. ⛁ [Modelagem do Banco de Dados](https://github.com/guilhermepatr/BrewHub/wiki/3.-Modelagem-do-Banco-de-Dados)
-4. 🔐 [Autenticação e Área Restrita]
+4. 🔐 [Autenticação e Área Restrita](https://github.com/guilhermepatr/BrewHub/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
 5. 🆕 [CRUD]
 6. ↔️ [NxN e 1xN]
 7. 📤 [Upload de Imagem]
